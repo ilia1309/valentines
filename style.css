@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: "Sylfaen", "Noto Serif Georgian", serif;
+    background: #fff0f5;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    text-align: center;
+    transition: opacity 0.8s ease;
+}
+
+
+.hidden {
+    display: none;
+}
+
+h1,
+h2 {
+    color: #d6336c;
+}
+
+.buttons button {
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: #ff6b81;
+    color: white;
+}
+
+.buttons button:hover {
+    background: #ff4757;
+}
+
+.place-img {
+    width: 200px;
+    margin: 20px 0;
+}
+
+.love {
+    font-size: 20px;
+    color: #c9184a;
+}
+
+.buttons button {
+    font-size: 20px;
+}
+
+.place-img {
+    max-width: 80%;
+    height: auto;
+}
+
+.fade-out {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.fade-in {
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.love-fall {
+    position: fixed;
+    top: -30px;
+    font-size: 22px;
+    font-family: "Sylfaen", "Noto Serif Georgian", serif;
+    color: #c9184a;
+    opacity: 0.9;
+    animation: fall 6s linear;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
